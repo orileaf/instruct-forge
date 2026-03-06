@@ -520,12 +520,6 @@ For more detailed technical information, please refer to:
 
 ---
 
-## 📄 许可证 / License
-
-Apache License 2.0
-
----
-
 ## 📝 文档历史 / Document History
 
 | 版本 / Version | 日期 / Date | 变更 / Changes |
